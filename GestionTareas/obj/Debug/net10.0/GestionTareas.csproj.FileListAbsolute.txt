@@ -1,0 +1,14 @@
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\bin\Debug\net10.0\GestionTareas.exe
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\bin\Debug\net10.0\GestionTareas.deps.json
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\bin\Debug\net10.0\GestionTareas.runtimeconfig.json
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\bin\Debug\net10.0\GestionTareas.dll
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\bin\Debug\net10.0\GestionTareas.pdb
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\obj\Debug\net10.0\GestionTareas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\obj\Debug\net10.0\GestionTareas.AssemblyInfoInputs.cache
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\obj\Debug\net10.0\GestionTareas.AssemblyInfo.cs
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\obj\Debug\net10.0\GestionTareas.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\obj\Debug\net10.0\GestionTareas.dll
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\obj\Debug\net10.0\refint\GestionTareas.dll
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\obj\Debug\net10.0\GestionTareas.pdb
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\obj\Debug\net10.0\GestionTareas.genruntimeconfig.cache
+C:\Users\Lucas\Desktop\UE\UE-Practicas\Practica entregable DAW\abril 2026\Fundamentos de prog\GestionTareas\obj\Debug\net10.0\ref\GestionTareas.dll
